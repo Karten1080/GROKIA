@@ -1,0 +1,17 @@
+# Grok Terminal Pro - Dépendances
+# Application Desktop pour analyse de marché
+
+# Interface graphique
+customtkinter>=5.2.0
+pillow>=10.0.0
+
+# Données financières
+yfinance>=0.2.40
+pandas>=2.0.0
+
+# Utilitaires
+pytz>=2024.1
+python-dotenv>=1.0.0
+
+# Création de l'exécutable
+pyinstaller>=6.0.0
